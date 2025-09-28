@@ -1,0 +1,70 @@
+```
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# IDE/project files
+*.sublime-project
+*.sublime-workspace
+.vscode/
+.idea/
+nbproject/
+
+# Composer dependencies
+/vendor/
+/composer.lock
+
+# Node dependencies (if frontend build tools are used)
+node_modules/
+npm-debug.log
+yarn-error.log
+pnpm-debug.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Logs and debug
+*.log
+*.cache
+*.tmp
+php_errors.log
+
+# PHPUnit
+.phpunit.result.cache
+/tests/_output/
+coverage/
+
+# Symfony/Laravel specific
+/storage/
+/bootstrap/cache/
+/public/storage
+/public/hot
+/public/mix-manifest.json
+
+# Other frameworks (optional)
+# CakePHP
+/tmp/cache/models/
+/tmp/cache/persistent/
+/tmp/cache/views/
+/tmp/logs/
+/tmp/sessions/
+/tmp/tests/
+/tmp/cache/
+/logs/
+
+# WordPress
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/advanced-cache.php
+wp-content/object-cache.php
+wp-content/wp-cache-config.php
+
+# Backup files
+*.bak
+*.swp
+*.orig
+*.old
+```
